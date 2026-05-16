@@ -1,0 +1,12 @@
+[project]
+name = "cpython"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.9.0",
+    "numpy>=2.1.0",
+    "python-pptx>=1.0.2",
+    "scapy>=2.7.0",
+]
